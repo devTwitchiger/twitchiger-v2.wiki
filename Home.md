@@ -8,4 +8,4 @@ How to use the TexturePack?
 ***
 **Something doesnt work properly?**
 
-[send an request](https://github.com/devTwitchiger/twitchiger-v2/issues)
+[Send an request!](https://github.com/tonceDev/twitchiger-v2/issues)
